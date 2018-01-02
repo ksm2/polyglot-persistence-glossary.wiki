@@ -1,6 +1,7 @@
 # CAP Theorem
+> tagged with: [#SLAs](SLAs)
 
-CAP Theorem states that a database can either be [consistent](consistency), highly available, or partition-tolerant.  
+CAP Theorem states that a database can only fulfill two of the three following properties: [Consistency](consistency), [Availability](availability), or [Partition tolerance](partition-tolerance).  
 
 
 

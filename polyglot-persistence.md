@@ -7,5 +7,5 @@ _There is no content for Polyglot Persistence yet!_
 ***
 
 * [Go to Overview](Home)
-* Previous: [Orient DB](orient-db)
+* Previous: [Partition tolerance](partition-tolerance)
 * Next: [PostgreSQL](postgresql)

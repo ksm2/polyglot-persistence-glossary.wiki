@@ -8,5 +8,5 @@ _There is no content for ElasticSearch yet!_
 ***
 
 * [Go to Overview](Home)
-* Previous: [Document Store](document-store)
-* Next: [Expiration-Based Caching](expiration-based-caching)
+* Previous: [Elasticity](elasticity)
+* Next: [Expiration-based caching](expiration-based-caching)

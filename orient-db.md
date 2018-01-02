@@ -9,4 +9,4 @@ _There is no content for Orient DB yet!_
 
 * [Go to Overview](Home)
 * Previous: [NoXperanto](noxperanto)
-* Next: [Polyglot Persistence](polyglot-persistence)
+* Next: [Partition tolerance](partition-tolerance)

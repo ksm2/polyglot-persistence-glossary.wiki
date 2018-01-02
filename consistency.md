@@ -1,4 +1,5 @@
 # Consistency
+> tagged with: [#SLAs](SLAs)
 
 _There is no content for Consistency yet!_
 

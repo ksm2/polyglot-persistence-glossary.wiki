@@ -1,6 +1,6 @@
-# Invalidation-Based Caching
+# Invalidation-based caching
 
-_There is no content for Invalidation-Based Caching yet!_
+_There is no content for Invalidation-based caching yet!_
 
 
 

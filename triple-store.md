@@ -7,5 +7,5 @@ _There is no content for Triple Store yet!_
 ***
 
 * [Go to Overview](Home)
-* Previous: [Tengu](tengu)
+* Previous: [Throughput](throughput)
 * Next: [Volt DB](volt-db)

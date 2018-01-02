@@ -1,6 +1,6 @@
-# Expiration-Based Caching
+# Expiration-based caching
 
-_There is no content for Expiration-Based Caching yet!_
+_There is no content for Expiration-based caching yet!_
 
 
 

@@ -8,5 +8,5 @@ _There is no content for Mongo DB yet!_
 ***
 
 * [Go to Overview](Home)
-* Previous: [Lambda Architecture](lambda-architecture)
+* Previous: [Latency](latency)
 * Next: [MySQL](mysql)

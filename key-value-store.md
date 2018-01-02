@@ -8,5 +8,5 @@ _There is no content for Key-Value Store yet!_
 ***
 
 * [Go to Overview](Home)
-* Previous: [Invalidation-Based Caching](invalidation-based-caching)
+* Previous: [Invalidation-based caching](invalidation-based-caching)
 * Next: [Lambda Architecture](lambda-architecture)

@@ -2,6 +2,7 @@
 
 [**Tags**](Tags)
 
+* [#SLAs](SLAs)
 * [#Database](Database)
 * [#WideColumnStore](WideColumnStore)
 * [#NewSQL](NewSQL)
